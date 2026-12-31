@@ -10,13 +10,11 @@ Apple Developer登録用として作成しています。
 
 ## 📋 サイト概要
 
-高校生向けの物理教育YouTubeチャンネル「たのしいぶつり」の紹介と、合同会社Cornの企業情報を掲載しています。
+合同会社Cornのサービス全体(YouTube・教材サイト・Ricree・アプリ・本)と、代表・会社の情報を掲載しています。
 
-### 主なセクション
-- **ヒーローセクション**: サービス紹介とYouTubeリンク
-- **YouTubeチャンネル**: チャンネルの特徴（わかりやすい解説、高校生向けコンテンツ、楽しく学べる）
-- **私の想い**: 物理教育への想いを記載
-- **会社概要**: 日英バイリンガルでの企業情報（Apple Developer審査対応）
+### 主なセクション(index.html)
+- 01 動画(YouTube・教材サイト) / 02 Ricree / 03 アプリ(Sophica・SophicaQuest・SophicaCode)
+- 04 本 / 05 代表について / 06 会社概要(日英・Apple Developer 審査対応)
 
 ## 🛠️ 技術スタック
 
@@ -28,13 +26,17 @@ Apple Developer登録用として作成しています。
 
 ```
 cornwebsite/
-├── index.html          # メインHTMLファイル
-├── styles.css          # スタイルシート
-├── kv-image.jpeg       # キービジュアル画像
-├── logo.png            # ファビコン
-├── CNAME               # カスタムドメイン設定
-└── README.md           # このファイル
+├── index.html / sophica.html   # トップ・Sophica のページ
+├── site.css                    # 上の2ページの見た目(直したら ?v= の版も上げる)
+├── assets/home/                # 上の2ページの絵と動画
+├── sophicaquest*.html, sophicaquest.css, assets/sophicaquest/
+├── privacy-policy.html, terms-of-service.html, legal.css, styles.css  # 規約(アプリから参照)
+├── app-ads.txt                 # AdMob(消さない)
+├── CNAME                       # カスタムドメイン設定(消さない)
+└── README.md
 ```
+
+main へ push するとそのまま本番に出ます。
 
 ## 🚀 デプロイ方法
 
@@ -71,7 +73,7 @@ GitHub Pagesが自動的にデプロイします（数分かかる場合があ�
 `https://www.youtube.com/@tanoshi-butsuri` の部分を検索して置換してください。
 
 ### デザインの変更
-[styles.css](styles.css) でカラーやレイアウトを調整できます。
+[site.css](site.css) でカラーやレイアウトを調整できます。
 
 ## 📞 お問い合わせ
 
@@ -87,7 +89,7 @@ example.com
 ```
 
 ### デザインの変更
-[styles.css](styles.css) を編集してカラーやレイアウトを調整できます。
+[site.css](site.css) を編集してカラーやレイアウトを調整できます。
 
 ## 🌐 デプロイ後の確認
 - GitHub Pages URL: `https://yourusername.github.io/repo-name/`
@@ -98,17 +100,6 @@ example.com
 
 ## 📱 Apple Developer登録での利用
 このWebサイトのURLを、Apple Developer Program登録時の「会社Webサイト」として使用できます。
-
-## 📄 ファイル構成
-```
-.
-├── index.html          # メインHTML
-├── styles.css          # スタイルシート
-├── CNAME              # カスタムドメイン設定
-├── README.md          # このファイル
-└── .github/
-    └── copilot-instructions.md
-```
 
 ## ⚠️ 注意事項
 - Apple Developer登録には、会社の実在性を証明できる情報が必要です
